@@ -1,5 +1,9 @@
+
+
 # Fotograma
 
+![Home](screenshots/home.png)
+![Gallery](screenshots/gallery.png)
 Take screenshots of your rooted LG webOS TV with a remote button of your choice.
 
 - Live button code viewer to pick your button
